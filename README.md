@@ -18,8 +18,9 @@ Computational Heat Transfer • CFD • PINNs • Scientific Machine Learning �
 </p>
 
 <p>
-<a href="https://www.linkedin.com/in/javadmortazavian/">LinkedIn</a> |
-<a href="https://scholar.google.com/citations?user=1OKUCEsAAAAJ&hl=en">Google Scholar</a> |
+<a href="https://www.linkedin.com/in/javadmortazavian/" target="_blank">LinkedIn</a> |
+<a href="https://scholar.google.com/citations?user=1OKUCEsAAAAJ&hl=en" target="_blank">Google Scholar</a> |
+<a href="https://github.com/javad-mortazavian" target="_blank">GitHub</a> |
 <a href="mailto:javad.mortazavian@email.ucr.edu">Email</a>
 </p>
 </td>
