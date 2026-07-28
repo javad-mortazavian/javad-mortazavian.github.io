@@ -60,7 +60,7 @@ My current work focuses on developing physics-informed neural networks for forwa
 
 LLM-powered AI agent for OpenFOAM and scientific computing workflows, designed to support simulation setup, automation, troubleshooting, and engineering analysis.
 
-**Technologies:** Python, OpenFOAM, LLMs, RAG, Engineering Automation
+**Technologies:** Python, OpenFOAM, C++, LLMs, RAG, Engineering Automation
 
 ---
 
@@ -68,7 +68,7 @@ LLM-powered AI agent for OpenFOAM and scientific computing workflows, designed t
 
 Multi-fidelity machine learning and deep learning surrogate models for predicting urban wind patterns, pollutant dispersion, and structural wind loads around buildings.
 
-**Technologies:** Python, PyTorch, Machine Learning, Deep Learning, CFD, Reduced-Order Modeling
+**Technologies:** Python, PyTorch, Machine Learning, Deep Learning, CFD, C++
 
 ---
 
@@ -77,6 +77,14 @@ Multi-fidelity machine learning and deep learning surrogate models for predictin
 A parametric framework for benchmarking generic wind-flow patterns and evaluating the effects of urban morphology on airflow behavior in dense urban environments.
 
 **Technologies:** CFD, OpenFOAM, Urban Fluid Mechanics, Parametric Analysis, Data Analysis
+
+---
+
+### Urban Wind Energy Assessment Using CFD and POD
+
+Investigated wind-energy potential near high-rise buildings using full-order computational fluid dynamics simulations and reduced-order modeling based on Proper Orthogonal Decomposition. The study identifies dominant coherent flow structures, turbulence-intensity patterns, and regions of high power density to support the optimal placement of urban wind turbines.
+
+**Technologies:** Computational Fluid Dynamics, Proper Orthogonal Decomposition, Reduced-Order Modeling, Urban Wind Energy, Turbulence Analysis, Scientific Computing
 
 ---
 
