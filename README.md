@@ -43,9 +43,9 @@ My current work focuses on developing physics-informed neural networks for forwa
 
 ## Technical Skills
 
-**Programming:** Python, C++, MATLAB, Git
+**Programming:** Python, C/C++, MATLAB, Git, Java, EES, Arduino
 
-**Machine Learning:** PyTorch, PINNs, Deep Learning
+**Machine Learning:** PyTorch, TensorFlow, TorchVision
 
 **CFD and Thermal Simulation:** OpenFOAM, ANSYS Fluent, COMSOL Multiphysics, ANSYS CFX
 
@@ -57,15 +57,33 @@ My current work focuses on developing physics-informed neural networks for forwa
 
 ### foam_agent
 
-LLM-powered AI agent for OpenFOAM and scientific computing workflows.
+LLM-powered AI agent for OpenFOAM and scientific computing workflows, designed to support simulation setup, automation, troubleshooting, and engineering analysis.
 
 **Technologies:** Python, OpenFOAM, LLMs, RAG, Engineering Automation
 
-### PINNs for Porous Media
+---
 
-Physics-informed neural networks for forward and inverse heat-transfer problems in porous media.
+### Multi-Fidelity Surrogate Modeling for Urban Wind Engineering
 
-**Technologies:** PyTorch, PINNs, Deep Learning
+Multi-fidelity machine learning and deep learning surrogate models for predicting urban wind patterns, pollutant dispersion, and structural wind loads around buildings.
+
+**Technologies:** Python, PyTorch, Machine Learning, Deep Learning, CFD, Reduced-Order Modeling
+
+---
+
+### Morphology–Flow Coupling in Dense Urban Areas
+
+A parametric framework for benchmarking generic wind-flow patterns and evaluating the effects of urban morphology on airflow behavior in dense urban environments.
+
+**Technologies:** CFD, OpenFOAM, Urban Fluid Mechanics, Parametric Analysis, Data Analysis
+
+---
+
+### PINNs for Porous-Media Transport
+
+Physics-informed neural networks for solving complex forward and inverse heat- and mass-transfer problems in porous media.
+
+**Technologies:** PyTorch, PINNs, Scientific Machine Learning, Heat Transfer, Porous Media, Inverse Problems
 
 ## Selected Publications
 
