@@ -55,7 +55,7 @@ My current work focuses on developing physics-informed neural networks for forwa
 
 ## Featured Projects
 
-### foam_agent
+### FOAM_Agent
 
 LLM-powered AI agent for OpenFOAM and scientific computing workflows, designed to support simulation setup, automation, troubleshooting, and engineering analysis.
 
