@@ -1,5 +1,17 @@
 # Javad Mortazavian
 
+<table>
+<tr>
+<td width="210" valign="top">
+
+<img src="./assets/javad-mortazavian-headshot.jpg"
+     alt="Javad Mortazavian"
+     width="180">
+
+</td>
+
+<td valign="top">
+
 Ph.D. Student in Mechanical Engineering  
 University of California, Riverside
 
@@ -100,7 +112,3 @@ B.Sc. Mechanical Engineering
 
 ## Contact
 You can reach me via [javad.mortazavian@email.ucr.edu](mailto:javad.mortazavian@email.ucr.edu).
-
-
-<img src="./assets/Mortazavian- Professional headshot.jpg" alt="Professional-headshot" width="100">
-
