@@ -56,6 +56,14 @@ My current work focuses on developing physics-informed neural networks for forwa
 
 ## Featured Projects
 
+### PINNs for Porous-Media Transport
+
+Physics-informed neural networks for solving complex forward and inverse heat- and mass-transfer problems in porous media.
+
+**Technologies:** PyTorch, PINNs, Scientific Machine Learning, Heat Transfer, Porous Media, Inverse Problems
+
+---
+
 ### FOAM_Agent
 
 LLM-powered AI agent for OpenFOAM and scientific computing workflows, designed to support simulation setup, automation, troubleshooting, and engineering analysis.
@@ -86,13 +94,7 @@ Investigated wind-energy potential near high-rise buildings using full-order com
 
 **Technologies:** Computational Fluid Dynamics, Proper Orthogonal Decomposition, Reduced-Order Modeling, Urban Wind Energy, Turbulence Analysis, Scientific Computing
 
----
 
-### PINNs for Porous-Media Transport
-
-Physics-informed neural networks for solving complex forward and inverse heat- and mass-transfer problems in porous media.
-
-**Technologies:** PyTorch, PINNs, Scientific Machine Learning, Heat Transfer, Porous Media, Inverse Problems
 
 ## Selected Publications
 
