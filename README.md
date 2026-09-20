@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td width="210" valign="top">
-<img src="./assets/javad-mortazavian-headshot.jpg"
+<img src="./assets/javad-mortazavian-headshot.jpeg"
      alt="Professional headshot of Javad Mortazavian"
      width="180">
 </td>
